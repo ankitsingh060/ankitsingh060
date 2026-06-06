@@ -110,11 +110,21 @@ Backend engineer with **3+ years** building production-grade microservices, even
 
 ## Featured Projects
 
-| Project | What It Does | Key Design Decision | Stack |
-|---------|-------------|---------------------|-------|
-| [**TaskFlow**](https://github.com/ankitsingh060/taskflow-ankit-singh) | Production REST API — JWT auth, connection pooling, full integration tests | No ORM — raw pgx for query control & performance predictability | Go · PostgreSQL · Docker |
-| [**InvenOrder**](https://github.com/ankitsingh060/inventory-order-system) | Full-stack inventory & order system with atomic stock management | ACID transactions for consistency under concurrent orders | FastAPI · React · PostgreSQL · Docker |
-| [**ShowBooking**](https://github.com/ankitsingh060/showbookingsystem) | Booking platform with FIFO waitlist and auto seat promotion | Thread-safe atomic ID generation — zero race conditions | Java · SOLID · Design Patterns |
+### 🔧 Backend Systems & Microservices
+
+| Project | What It Does | Stack |
+|---------|-------------|-------|
+| [**PayFlow**](https://github.com/ankitsingh060/payflow) | Payment gateway microservice — Razorpay, Stripe, PayU · Idempotent orders, refunds, subscriptions, webhook processing, reconciliation | Java · Spring Boot · Kafka · Redis · PostgreSQL |
+| [**NotifyHub**](https://github.com/ankitsingh060/notifyhub) | Multi-channel notification engine — Email, SMS, WhatsApp, Push · Kafka-driven, DLQ, rate limiting, delivery tracking, bulk broadcast | Java · Spring Boot · Kafka · Redis · Firebase |
+| [**AuthShield**](https://github.com/ankitsingh060/authshield) | Production auth service — JWT + refresh rotation, OAuth2 social login, RBAC, MFA (TOTP + OTP), session management, audit log | Java · Spring Boot · Spring Security · Redis |
+
+### 🛠️ Side Projects
+
+| Project | What It Does | Stack |
+|---------|-------------|-------|
+| [**TaskFlow**](https://github.com/ankitsingh060/taskflow-ankit-singh) | REST API — JWT auth, no-ORM raw pgx, connection pooling, full integration tests | Go · PostgreSQL · Docker |
+| [**InvenOrder**](https://github.com/ankitsingh060/inventory-order-system) | Inventory & order system — ACID transactions, atomic stock management | FastAPI · React · PostgreSQL · Docker |
+| [**ShowBooking**](https://github.com/ankitsingh060/showbookingsystem) | Booking platform — SOLID principles, FIFO waitlist, thread-safe atomic ID generation | Java · OOP · Design Patterns |
 
 ---
 
